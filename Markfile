@@ -1,0 +1,21 @@
+.PHONY: setup run test lint clean
+
+setup:
+	pip install -r requirements.txt
+	python -c "from src.emission_model import train_and_save; train_and_save()"
+	python -c "from src.database import init_db; init_db()"
+	@echo "Setup complete. Models trained and DB initialized."
+
+run:
+	streamlit run app/main.py
+
+test:
+	pytest tests/
+
+lint:
+	flake8 app/ src/ tests/ --count --select=E9,F63,F7,F82 --show-source --statistics
+
+clean:
+	rm -rf __pycache__
+	rm -f *.pkl
+	rm -f eco_route.db

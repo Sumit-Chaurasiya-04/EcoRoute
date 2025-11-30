@@ -1,0 +1,7 @@
+Scope 1 emissions are direct emissions from owned or controlled sources.
+Scope 2 emissions are indirect emissions from the generation of purchased energy.
+Scope 3 emissions are all indirect emissions (not included in scope 2) that occur in the value chain of the reporting company.
+Carbon tax is a fee imposed on the burning of carbon-based fuels (coal, oil, gas).
+Optimizing logistics routes can reduce CO2 emissions by up to 20% by avoiding congestion.
+Electric vehicles have zero tailpipe emissions but have a manufacturing carbon footprint.
+ESG stands for Environmental, Social, and Governance.

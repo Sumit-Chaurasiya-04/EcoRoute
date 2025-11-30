@@ -1,0 +1,3 @@
+timestamp,origin,destination,vehicle_type,distance_km,predicted_co2_kg,selected_mode
+2024-01-01T10:00:00,Hub_A,Hub_B,Standard Van (Index 1.0),430,65.5,balanced
+2024-01-02T14:30:00,Hub_B,Hub_D,Heavy Truck (Index 1.5),1200,320.1,time
